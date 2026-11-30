@@ -3517,6 +3517,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/bateria-26650-recargable-4800mah-4-2v-bossney.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/gas-butano-fix-ultra-refinado-valvula-universal-200-ml.html</loc>
     <priority>0.7</priority>
   </url>
@@ -4570,10 +4574,6 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/convertidor-vga-a-hdmi-alta-definicion-con-audio.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/producto/audifonos-de-vincha-bluetooth-con-cancelacion-de-ruido-gama-pro-nova.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -5693,10 +5693,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/caja-de-carton-microcorrugado-12x20x30-cm-pack-50-unidades.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/caja-de-carton-microcorrugado-20x24x30-cm-pack-50-unidades.html</loc>
     <priority>0.7</priority>
   </url>
@@ -5906,6 +5902,18 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/conector-de-abs-34-sistema-click-antifugas-para-grifocano-manguera-truper-click-gr.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/conector-adaptador-macho-34-de-plastico-para-accesorios-de-riego-truper-click-m.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/conector-adaptador-rapido-hembra-34-de-plastico-para-grifo-truper-click-f.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/kit-de-conectores-adaptadores-34-de-plastico-sistema-click-para-mangueras-y-accesorios-truper.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6685,6 +6693,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/audifonos-de-vincha-bluetooth-con-cancelacion-de-ruido-gama-pro-nova.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/power-bank15000mah-carga-inalambrica-25w-carga-inalambrica-magsafe-cp14.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6806,6 +6818,10 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/ventilador-de-pedestal-oster-18-75w-eosvelist1631-6h-con-6-aspas-y-3-velocidades.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/caja-de-carton-microcorrugado-12x20x30-cm-pack-50-unidades.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
