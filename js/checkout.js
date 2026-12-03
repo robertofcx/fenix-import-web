@@ -632,21 +632,65 @@ const NUMERO_WHATSAPP = "51978821080";
       `;
     }).join("");
   }
-  function buscarRecargoCotizarManual() {
-    const carrito = obtenerCarrito();
-    return carrito.some(item => {
-      const p = productosCatalogo.find(pr => pr.sku === item.sku);
-      return p && p.recargo === "COTIZAR";
-    });
+  // ---------- Recargo de delivery por volumen y peso ----------
+  // Se calcula sobre el TOTAL del pedido (suma de todas las unidades):
+  //   Volumen: hasta 27,000 cm³ sin recargo | 50,000 +S/3 | 70,000 +S/6 | 106,000 +S/9 | más → auto (cotizar)
+  //   Peso:    hasta 4,000 g sin recargo | 6,000 +S/2 | 8,000 +S/3 | 10,000 +S/4 | 15,000 +S/5 | más → auto (cotizar)
+  // Los recargos de volumen y peso se suman.
+  const TRAMOS_VOLUMEN = [[27000, 0], [50000, 3], [70000, 6], [106000, 9]];          // cm³ → S/
+  const TRAMOS_PESO    = [[4000, 0], [6000, 2], [8000, 3], [10000, 4], [15000, 5]];  // g → S/
+
+  // Encuentra el producto también cuando el carrito tiene un color/talla (variante)
+  function buscarProductoDeItem(sku) {
+    const s = String(sku).toUpperCase();
+    return productosCatalogo.find(p => String(p.sku).toUpperCase() === s ||
+      (p.variantes || []).some(v => String(v.sku).toUpperCase() === s)) || null;
   }
-  function calcularRecargoVolumen() {
-    const carrito = obtenerCarrito();
-    let total = 0;
-    carrito.forEach(item => {
-      const p = productosCatalogo.find(pr => pr.sku === item.sku);
-      if (p && typeof p.recargo === "number") total += p.recargo * item.cantidad;
+  function leerNumero(t) { return parseFloat(String(t).replace(",", ".")); }
+
+  // Usa pesoG / volumenCm3 si vienen en productos.json; si no, los lee del texto de
+  // "características" ("Peso: X Kg" y "Dimensiones del empaque: A x B x C cm").
+  function obtenerPesoYVolumen(p) {
+    let pesoG = Number(p.pesoG), volumenCm3 = Number(p.volumenCm3);
+    const texto = p.caracteristicas || "";
+    if (!(pesoG > 0)) {
+      const m = texto.match(/^\s*Peso:\s*(\d+(?:[.,]\d+)?)\s*Kg/im);
+      pesoG = m ? leerNumero(m[1]) * 1000 : NaN;
+    }
+    if (!(volumenCm3 > 0)) {
+      const n = "(\\d+(?:[.,]\\d+)?)\\s*[x×]\\s*(\\d+(?:[.,]\\d+)?)\\s*[x×]\\s*(\\d+(?:[.,]\\d+)?)";
+      const m = texto.match(new RegExp("Dimensiones del empaque:\\s*" + n, "i"))
+             || texto.match(new RegExp("Dimensiones del producto(?: Max)?:\\s*" + n, "i"));
+      volumenCm3 = m ? leerNumero(m[1]) * leerNumero(m[2]) * leerNumero(m[3]) : NaN;
+    }
+    return { pesoG, volumenCm3, completo: pesoG > 0 && volumenCm3 > 0 };
+  }
+
+  function recargoPorTramo(valor, tramos) {
+    for (const [limite, monto] of tramos) if (valor <= limite) return monto;
+    return null; // supera el máximo → envío en auto
+  }
+
+  // Devuelve { cotizar, monto, pesoTotal, volumenTotal }
+  function calcularRecargoPedido() {
+    // Si el catálogo no cargó no se puede calcular: mejor cotizar que cobrar de menos
+    if (!productosCatalogo.length) return { cotizar: true, monto: 0, pesoTotal: 0, volumenTotal: 0 };
+    let pesoTotal = 0, volumenTotal = 0, recargoSinDatos = 0, cotizar = false;
+    obtenerCarrito().forEach(item => {
+      const p = buscarProductoDeItem(item.sku);
+      if (!p || p.recargo === "COTIZAR") { cotizar = true; return; }
+      const d = obtenerPesoYVolumen(p);
+      if (d.completo) {
+        pesoTotal    += d.pesoG * item.cantidad;
+        volumenTotal += d.volumenCm3 * item.cantidad;
+      } else if (typeof p.recargo === "number") {
+        recargoSinDatos += p.recargo * item.cantidad; // respaldo: producto sin peso/medidas
+      }
     });
-    return total;
+    const rv = recargoPorTramo(volumenTotal, TRAMOS_VOLUMEN);
+    const rp = recargoPorTramo(pesoTotal, TRAMOS_PESO);
+    if (cotizar || rv === null || rp === null) return { cotizar: true, monto: 0, pesoTotal, volumenTotal };
+    return { cotizar: false, monto: rv + rp + recargoSinDatos, pesoTotal, volumenTotal };
   }
   function actualizarResumen() {
     const carrito = obtenerCarrito();
@@ -655,7 +699,7 @@ const NUMERO_WHATSAPP = "51978821080";
     document.getElementById("resumen-subtotal").textContent = "S/ " + subtotal.toFixed(2);
     const tipoEntrega = document.querySelector('input[name="tipoEntrega"]:checked')?.value || "recojo";
     const elResumenEnvio = document.getElementById("resumen-envio");
-    const requiereCotizacionManual = buscarRecargoCotizarManual();
+    const recargoPedido = calcularRecargoPedido();
     let envio = 0;
     let envioEsNumero = true;
     if (tipoEntrega === "recojo") {
@@ -667,7 +711,7 @@ const NUMERO_WHATSAPP = "51978821080";
         ? `<span class="valor-cotizar">Pago adelantado — se cotiza</span>`
         : `<span class="valor-cotizar">Se paga en la agencia</span>`;
       envioEsNumero = false;
-    } else if (requiereCotizacionManual) {
+    } else if (recargoPedido.cotizar) {
       elResumenEnvio.innerHTML = `<span class="valor-cotizar">A cotizar</span>`;
       envioEsNumero = false;
     } else {
@@ -678,7 +722,7 @@ const NUMERO_WHATSAPP = "51978821080";
         envioEsNumero = false;
       } else {
         const costoDistrito = Number(elDistrito.selectedOptions[0].dataset.costo) || 0;
-        envio = costoDistrito + calcularRecargoVolumen();
+        envio = costoDistrito + recargoPedido.monto;
       }
     }
     // El IGV aplica sobre productos Y delivery (si el delivery tiene costo numérico)
@@ -996,17 +1040,17 @@ const NUMERO_WHATSAPP = "51978821080";
     // provincia también J/K) — no hace falta repetirlos acá.
     const notasParaSheet = notas;
     const subtotal = carrito.reduce((s, i) => s + extraerPrecioNumerico(i.precio) * i.cantidad, 0);
-    const requiereCotizacionManual = buscarRecargoCotizarManual();
+    const recargoPedido = calcularRecargoPedido();
     let envio = 0;
     let envioEsNumero = false;
     let envioTexto = "Sin costo (recojo en almacén)";
     if (tipoEntrega === "lima") {
-      if (requiereCotizacionManual) {
-        envioTexto = "A cotizar (pedido incluye artículo grande/pesado)";
+      if (recargoPedido.cotizar) {
+        envioTexto = "A cotizar (el pedido supera el peso o volumen máximo; se envía en auto)";
       } else {
         const elDistrito = document.getElementById("input-distrito");
         const costoDistrito = Number(elDistrito.selectedOptions[0]?.dataset.costo) || 0;
-        envio = costoDistrito + calcularRecargoVolumen();
+        envio = costoDistrito + recargoPedido.monto;
         envioEsNumero = true;
       }
     } else if (tipoEntrega === "provincia") {
@@ -1040,7 +1084,7 @@ const NUMERO_WHATSAPP = "51978821080";
     mensaje += `Subtotal: S/ ${subtotal.toFixed(2)}\n`;
     if (conComprobante) mensaje += `IGV (18%): S/ ${igv.toFixed(2)}\n`;
     mensaje += `Envío: ${envioTexto}\n`;
-    mensaje += `Total: S/ ${total.toFixed(2)}${tipoEntrega === "provincia" || requiereCotizacionManual ? " + envío" : ""}\n\n`;
+    mensaje += `Total: S/ ${total.toFixed(2)}${tipoEntrega === "provincia" || (tipoEntrega === "lima" && recargoPedido.cotizar) ? " + envío" : ""}\n\n`;
     mensaje += `Datos del cliente:\n`;
     mensaje += `Nombre: ${nombre}\n`;
     mensaje += `Celular: ${celularComprador}\n`;
