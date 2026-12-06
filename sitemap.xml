@@ -197,15 +197,15 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/categoria/camping-y-supervivencia/sopletes-y-gas-butano.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/categoria/camping-y-supervivencia/navajas.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feniximportperu.com/categoria/camping-y-supervivencia/accesorios-tacticos.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/categoria/camping-y-supervivencia/sopletes-y-gas-butano.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -402,10 +402,6 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/categoria/herramientas/accesorios-para-exteriores.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/categoria/herramientas/sopletes-y-gas-butano.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -3645,6 +3641,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/linterna-tactica-de-mano-bossney-bs-3978-t6.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/linterna-frontal-con-sensor-iman-y-encendedor-bs-l3308.html</loc>
     <priority>0.7</priority>
   </url>
@@ -4110,10 +4110,6 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/maquina-afeitadora-rasuradora-shaver-profesional-kemei-3381.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/producto/insectocutor-electrico-modelo-panal-2w-hk-1107.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -5017,10 +5013,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/cargador-para-baterias-18650-bossney-bs-e6051.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/depiladora-corporal-3w-mujer-2-en-1-bossney-bs-h9205.html</loc>
     <priority>0.7</priority>
   </url>
@@ -5905,6 +5897,70 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/manguera-antitorceduras-de-25-metros-reforzada-con-4-capas-y-conexiones-58-truper-man-25x58x.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/manguera-reforzada-truper-58-4-capas-30-m-con-conexiones-metalicas-truper-man-30x58x.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/manguera-12-reforzada-3-capas-10-m-con-conexiones-plasticas-truper-man-10x12re.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/manguera-12-reforzada-3-capas-20-m-con-conexiones-plasticas-truper-man-20x12re.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/grapas-916-14-mm-de-acero-x1000-und-corona-10-6-mm-para-engrapadora-truper-et-50-916.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/grapas-38-de-acero-x1000-und-corona-11-2-mm-para-engrapadora-truper-et-21-38.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/pistola-metalica-para-jardineria-con-conector-rapido-34-truper-pr-202.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/manguera-58-reforzada-de-3-capas-en-rollo-de-100-m-truper-man-58r.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/manguera-34-reforzada-de-3-capas-en-rollo-de-100-m-truper-man-34r.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/manguera-1-reforzada-de-3-capas-en-rollo-de-truper-50-m-man-1r.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/conector-adaptador-rapido-hembra-truper-34-de-laton-solido-sistema-click-truper-click-fm.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/conector-rapido-macho-truper-34-de-laton-solido-sistema-click-truper-click-mm.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/aspersor-11-de-1-via-doble-chorro-y-estaca-metalica-truper-dos-11.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/cinta-de-aislar-de-18-m-x-19-mm-negra-xpack-8-und-truper-m-33.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/manguera-12-reforzada-3-capas-15-m-con-conexiones-plasticas-truper-man-15x12re.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/pistola-para-riego-7-de-8-funciones-plastica-con-recubrimiento-jardineria-ligera-truper-pr-409.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/mini-ventilador-6-3-de-escritorio-usb-silencioso-recargable-3-velocidades-opalux-op-tf63-bl.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6525,10 +6581,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/linterna-tactica-de-mano-bossney-bs-3978-t6.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/interruptor-inteligente-monopolar-con-conexion-wifi-amazon-alexa-y-google-assistant-nexxt-nhe-s100.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6582,6 +6634,10 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/detector-de-humo-con-alarma-9v-opalux-lx-98220v.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/insectocutor-electrico-modelo-panal-2w-hk-1107.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6750,6 +6806,10 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/pilas-recargables-aa-3500-mah-con-entrada-usb-tipo-c-1-5v.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/cargador-para-baterias-18650-bossney-bs-e6051.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
