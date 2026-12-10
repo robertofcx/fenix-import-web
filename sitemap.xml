@@ -449,15 +449,15 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/categoria/hogar-y-seguridad/sensores.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/categoria/hogar-y-seguridad/racks.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://feniximportperu.com/categoria/hogar-y-seguridad/plantillas-para-calzado.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/categoria/hogar-y-seguridad/sensores.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -2042,10 +2042,6 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/sensor-de-movimiento-360-ip44-opalux-st-18b-12mt.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/producto/sensor-de-movimiento-360-opalux-st-07.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -5669,6 +5665,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/caja-de-carton-microcorrugado-12x20x30-cm-pack-50-unidades.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/caja-de-carton-microcorrugado-20x24x30-cm-pack-50-unidades.html</loc>
     <priority>0.7</priority>
   </url>
@@ -5678,10 +5678,6 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/cubo-cargador-con-entrada-usb-c-40w-compatible-con-apple-iphone-ipad-macbook-air-apple-watch-etc.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/producto/insectocutor-electrico-brass-led-uv-20w-2x10w-mata-mosquitos-220v.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6885,7 +6881,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/caja-de-carton-microcorrugado-12x20x30-cm-pack-50-unidades.html</loc>
+    <loc>https://feniximportperu.com/producto/insectocutor-electrico-brass-led-uv-20w-2x10w-mata-mosquitos-220v.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
