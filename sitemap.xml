@@ -637,11 +637,11 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/categoria/implementos-para-vehiculos/cascos.html</loc>
+    <loc>https://feniximportperu.com/categoria/implementos-para-vehiculos/accesorios-para-motos.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/categoria/implementos-para-vehiculos/accesorios-para-motos.html</loc>
+    <loc>https://feniximportperu.com/categoria/implementos-para-vehiculos/cascos.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1034,10 +1034,6 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/casco-hoken-ff866-modular-doble-visor-talla-xl.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/producto/casco-hoken-ff702-modular-doble-visor-talla-m-negro-brilloso.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -5161,10 +5157,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/audifonos-inalambricos-recargables-32-horas-bluetooth-5-4-flex-4-movisun.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/audifonos-inalambricos-recargables-90-horas-bluetooth-5-3-flex-super-4-movisun.html</loc>
     <priority>0.7</priority>
   </url>
@@ -5830,10 +5822,6 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/bolso-porta-casco-negro-11l-con-correa-ajustable-impermeable-para-motocicleta-motowolf-mb8.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://feniximportperu.com/producto/soporte-360-para-gopro-e-insta360-con-pinza-motowolf-mdl3532b-antirrobo-para-motocicleta.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6833,6 +6821,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/audifonos-inalambricos-recargables-32-horas-bluetooth-5-4-flex-4-movisun.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/audifonos-inalambricos-earbox-buds9-bluetooth-6-0-con-cancelacion-activa-de-ruido-anc-modo-transparencia-y-20-horas-de-autonomia-movisun.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6878,6 +6870,10 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/extractor-de-aire-12-pulgadas-300mm-48w-para-ventilacion-de-ambientes-tolsen-79602.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/soporte-360-para-gopro-e-insta360-con-pinza-motowolf-mdl3532b-antirrobo-para-motocicleta.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
