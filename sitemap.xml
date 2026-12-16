@@ -2573,10 +2573,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/linterna-recargable-led-de-mano-5w-opalux-op-l9255.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/pilas-aa-recargables-de-litio-x-4-unds-usb-15v.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6278,6 +6274,10 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/poncho-para-lluvia-impermeable-pvc.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/linterna-recargable-led-de-mano-5w-opalux-op-l9255.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
