@@ -373,11 +373,11 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/categoria/herramientas/electrodomesticos.html</loc>
+    <loc>https://feniximportperu.com/categoria/herramientas/estabilizadores.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/categoria/herramientas/estabilizadores.html</loc>
+    <loc>https://feniximportperu.com/categoria/herramientas/electrodomesticos.html</loc>
     <priority>0.8</priority>
   </url>
   <url>
@@ -3461,10 +3461,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/hidrolavadora-electrica-1350-psi-1200-w-hila-1350p-2.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/candado-para-disco-de-motocicleta-5-5mm-hermex-cb-55.html</loc>
     <priority>0.7</priority>
   </url>
@@ -4613,10 +4609,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/binoculares-profesional-10x42-de-1000-metros-sanci-sc-w5102.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/freidora-de-aire-digital-7-5-litros-diamondforce-oster-ckstaf75wdssdf.html</loc>
     <priority>0.7</priority>
   </url>
@@ -4957,7 +4949,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/cinta-fragil-x6-unidades-panda-200-yd-182-metros.html</loc>
+    <loc>https://feniximportperu.com/producto/cinta-fragil-x6-unidades-panda-100-yd-92-metros.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -5729,10 +5721,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://feniximportperu.com/producto/cinta-de-aislar-de-9m-x-19mm-negra-xpack-6-und-pretul-m-22p.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://feniximportperu.com/producto/cinta-de-aislar-de-18m-x-19mm-negra-xpack-6-und-pretul-m-33p.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6070,6 +6058,10 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/cable-hdmi-2-1-ultra-high-speed-8k-60hz-4k-240hz-48gbps-hdr-earc-1m-ugreen-hd175.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/ventilador-torre-39-pulgadas-80w-3-velocidades-oscilacion-90-temporizador-120-min-trevely-vt-175.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -6641,6 +6633,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/hidrolavadora-electrica-1350-psi-1200-w-hila-1350p-2.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/flameador-soplete-recargable-master-fix.html</loc>
     <priority>0.7</priority>
   </url>
@@ -6889,6 +6885,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://feniximportperu.com/producto/binoculares-profesional-10x42-de-1000-metros-sanci-sc-w5102.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://feniximportperu.com/producto/freidora-de-aire-panel-tactil-9-litros-oster-ckstaf75wdssdf.html</loc>
     <priority>0.7</priority>
   </url>
@@ -7022,6 +7022,10 @@
   </url>
   <url>
     <loc>https://feniximportperu.com/producto/extractor-de-aire-12-pulgadas-300mm-48w-para-ventilacion-de-ambientes-tolsen-79602.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://feniximportperu.com/producto/cinta-de-aislar-de-9m-x-19mm-negra-xpack-6-und-pretul-m-22p.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
